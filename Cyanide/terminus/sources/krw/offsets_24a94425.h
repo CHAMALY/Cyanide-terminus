@@ -308,8 +308,11 @@ static inline KRWDuoRemoteCallTarget KRWDuoRemoteCallCurrentTarget(void)
             // The factory-preinstalled 24A94232 build shares the same
             // xnu-13432.2.10~176 kernel and arm64e.x1 layout as 24A94425.
             target = KRWDuoRemoteCallTarget24A94425;
-        } else if (KRWDuoSystemValueEquals("hw.machine", "iPhone19,2") &&
+        } else if ((KRWDuoSystemValueEquals("hw.machine", "iPhone19,2") ||
+                    KRWDuoSystemValueEquals("hw.machine", "iPhone19,7")) &&
                    KRWDuoSystemValueEquals("kern.osversion", "24A446")) {
+            // iPhone19,7 (iPhone 18 Pro Max) ships the identical 24A446 fileset
+            // kernelcache as iPhone19,2, so it reuses that RemoteCall record.
             target = KRWDuoRemoteCallTarget24A446;
         } else if ((KRWDuoSystemValueEquals("hw.machine", "iPhone18,1") ||
                     KRWDuoSystemValueEquals("hw.machine", "iPhone18,2")) &&

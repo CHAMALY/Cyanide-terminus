@@ -48,6 +48,7 @@ static const MGModel kMGModels[] = {
     { "iPhone18,3", "iPhone 17", 26.0, NO },
     { "iPhone18,1", "iPhone 17 Pro", 26.0, NO },
     { "iPhone18,2", "iPhone 17 Pro Max", 26.0, NO },
+    { "iPhone19,7", "iPhone 18 Pro Max", 27.0, NO },
     { "iPhone18,4", "iPhone Air", 26.0, NO },
     { "iPad16,3", "iPad Pro 11-inch (M4)", 17.4, YES },
     { "iPad16,4", "iPad Pro 11-inch (M4, Cellular)", 17.4, YES },
